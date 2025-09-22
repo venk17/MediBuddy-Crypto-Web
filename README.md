@@ -4,7 +4,7 @@ A modern, responsive cryptocurrency dashboard built with React and Tailwind CSS.
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://your-deployment-url.vercel.app)
+[View Live Demo](https://medi-buddy-crypto-web-fq2t.vercel.app/)
 
 ## ✨ Features
 
